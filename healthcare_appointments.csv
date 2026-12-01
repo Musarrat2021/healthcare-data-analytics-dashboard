@@ -1,0 +1,18 @@
+id,clinic,date,age,status
+CM-1001,Family Medicine,2026-01-15,18–34,Completed
+CM-1002,Pediatrics,2026-02-10,0–17,Scheduled
+CM-1003,Cardiology,2026-03-20,50–64,Completed
+CM-1004,Family Medicine,2026-04-05,35–49,Cancelled
+CM-1005,Dermatology,2026-05-12,18–34,Completed
+CM-1006,Pediatrics,2026-06-18,0–17,Scheduled
+CM-1007,Cardiology,2026-07-11,65+,Completed
+CM-1008,Family Medicine,2026-08-13,35–49,Completed
+CM-1009,Dermatology,2026-09-15,50–64,Cancelled
+CM-1010,Pediatrics,2026-10-18,0–17,Completed
+CM-1011,Cardiology,2026-11-21,65+,Scheduled
+CM-1012,Family Medicine,2026-12-24,18–34,Completed
+CM-1013,Family Medicine,2026-01-10,18–34,Completed
+CM-1014,Family Medicine,2026-01-25,18–34,Completed
+CM-1015,Family Medicine,2026-02-15,18–34,Completed
+CM-1016,Cardiology,2026-07-21,65+,Completed
+CM-1017,Cardiology,2026-08-11,65+,Completed
